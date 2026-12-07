@@ -72,7 +72,6 @@ Computer Science undergraduate specializing in backend services, database-backed
 ![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-161B22?style=for-the-badge&logo=githubactions&logoColor=2088FF)
-![Render](https://img.shields.io/badge/Render-161B22?style=for-the-badge&logo=render&logoColor=46E3B7)
 
 ---
 
