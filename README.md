@@ -88,4 +88,4 @@ Computer Science undergraduate specializing in backend services, database-backed
 ## Education & Credentials
 
 - **B.Tech in Computer Science & Engineering** — Institute of Aeronautical Engineering *(Expected 2028 · CGPA: 8.59)*
-- **Certifications:** Microsoft Certified: Azure AI Fundamentals (AI-901) · Harvard CS50x · AWS for Administrators · JPMorgan Chase Software Engineering Job Simulation
+- **Certifications:** Microsoft Certified: Azure AI Fundamentals (AI-901) · Harvard CS50x · AWS for Administrators - Infosys Springboard· JPMorgan Chase Software Engineering Job Simulation
