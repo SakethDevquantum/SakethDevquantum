@@ -6,8 +6,10 @@
 
 Computer Science undergraduate specializing in backend services, database-backed full-stack applications, and production-oriented AI workflows, grounded in Data Structures, Algorithms, OOP, and System Design.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMzOEJERjgiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0xMiAyYTE0LjUgMTQuNSAwIDAgMCAwIDIwIDE0LjUgMTQuNSAwIDAgMCAwLTIwIi8%2BPHBhdGggZD0iTTIgMTJoMjAiLz48L3N2Zz4%3D)](https://narayanagarisakethreddy.vercel.app/)
+[![Resume](https://img.shields.io/badge/Resume-161B22?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMzNEQzOTkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNiAyMmEyIDIgMCAwIDEtMi0yVjRhMiAyIDAgMCAxIDItMmg4YTIuNCAyLjQgMCAwIDEgMS43MDQuNzA2bDMuNTg4IDMuNTg4QTIuNCAyLjQgMCAwIDEgMjAgOHYxMmEyIDIgMCAwIDEtMiAyeiIvPjxwYXRoIGQ9Ik0xNCAydjVhMSAxIDAgMCAwIDEgMWg1Ii8%2BPHBhdGggZD0iTTEwIDlIOCIvPjxwYXRoIGQ9Ik0xNiAxM0g4Ii8%2BPHBhdGggZD0iTTE2IDE3SDgiLz48L3N2Zz4%3D)](https://narayanagarisakethreddy.vercel.app/resume.pdf)
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin-white&logoColor=white)](https://www.linkedin.com/in/saketh-reddy-narayanagari-519a37323/)
-[![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:narayanagarisakethreddy@gmail.com)
+[![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:saketreddynarayanagari@gmail.com)
 
 </div>
 
@@ -26,6 +28,7 @@ Computer Science undergraduate specializing in backend services, database-backed
 
 ![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-161B22?style=for-the-badge&logo=django&logoColor=44B78B)
 ![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=for-the-badge&logo=fastapi&logoColor=009688)
+![FastMCP (MCP)](https://img.shields.io/badge/FastMCP%20%28MCP%29-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=FFFFFF)
 ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
 ![Express.js](https://img.shields.io/badge/Express.js-161B22?style=for-the-badge&logo=express&logoColor=FFFFFF)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-161B22?style=for-the-badge&logo=socketdotio&logoColor=FFFFFF)
@@ -41,6 +44,7 @@ Computer Science undergraduate specializing in backend services, database-backed
 **Databases & Vector Stores**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=60A5FA)
+![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=60A5FA)
 ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=47A248)
 ![Redis](https://img.shields.io/badge/Redis-161B22?style=for-the-badge&logo=redis&logoColor=FF4438)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-161B22?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNGNTlFMEIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMi45NyAxMi45MkEyIDIgMCAwIDAgMiAxNC42M3YzLjI0YTIgMiAwIDAgMCAuOTcgMS43MWwzIDEuOGEyIDIgMCAwIDAgMi4wNiAwTDEyIDE5di01LjVsLTUtMy00LjAzIDIuNDJaIi8%2BPHBhdGggZD0ibTcgMTYuNS00Ljc0LTIuODUiLz48cGF0aCBkPSJtNyAxNi41IDUtMyIvPjxwYXRoIGQ9Ik03IDE2LjV2NS4xNyIvPjxwYXRoIGQ9Ik0xMiAxMy41VjE5bDMuOTcgMi4zOGEyIDIgMCAwIDAgMi4wNiAwbDMtMS44YTIgMiAwIDAgMCAuOTctMS43MXYtMy4yNGEyIDIgMCAwIDAtLjk3LTEuNzFMMTcgMTAuNWwtNSAzWiIvPjxwYXRoIGQ9Im0xNyAxNi41LTUtMyIvPjxwYXRoIGQ9Im0xNyAxNi41IDQuNzQtMi44NSIvPjxwYXRoIGQ9Ik0xNyAxNi41djUuMTciLz48cGF0aCBkPSJNNy45NyA0LjQyQTIgMiAwIDAgMCA3IDYuMTN2NC4zN2w1IDMgNS0zVjYuMTNhMiAyIDAgMCAwLS45Ny0xLjcxbC0zLTEuOGEyIDIgMCAwIDAtMi4wNiAwbC0zIDEuOFoiLz48cGF0aCBkPSJNMTIgOCA3LjI2IDUuMTUiLz48cGF0aCBkPSJtMTIgOCA0Ljc0LTIuODUiLz48cGF0aCBkPSJNMTIgMTMuNVY4Ii8%2BPC9zdmc%2B)
@@ -54,13 +58,17 @@ Computer Science undergraduate specializing in backend services, database-backed
 ![LangChain](https://img.shields.io/badge/LangChain-161B22?style=for-the-badge&logo=langchain&logoColor=34D399)
 ![LangGraph](https://img.shields.io/badge/LangGraph-161B22?style=for-the-badge&logo=langgraph&logoColor=38BDF8)
 ![NumPy](https://img.shields.io/badge/NumPy-161B22?style=for-the-badge&logo=numpy&logoColor=4DABCF)
+![Pandas](https://img.shields.io/badge/Pandas-161B22?style=for-the-badge&logo=pandas&logoColor=FFFFFF)
 ![Jupyter](https://img.shields.io/badge/Jupyter-161B22?style=for-the-badge&logo=jupyter&logoColor=F37626)
 
-**Cloud, Containers & DevOps**
+**Cloud, Containers & Environments**
 
 ![AWS](https://custom-icon-badges.demolab.com/badge/AWS-161B22?style=for-the-badge&logo=aws&logoColor=FF9900)
 ![Microsoft Azure](https://custom-icon-badges.demolab.com/badge/Azure-161B22?style=for-the-badge&logo=msazure&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Linux](https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-161B22?style=for-the-badge&logo=ubuntu&logoColor=E95420)
+![WSL](https://img.shields.io/badge/WSL-161B22?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMzOEJERjgiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMTloOCIvPjxwYXRoIGQ9Im00IDE3IDYtNi02LTYiLz48L3N2Zz4%3D)
 ![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-161B22?style=for-the-badge&logo=githubactions&logoColor=2088FF)
@@ -70,10 +78,10 @@ Computer Science undergraduate specializing in backend services, database-backed
 
 ## Capabilities
 
-- **Backend Systems & API Architecture** — Designing RESTful services, session-managed background workflows, real-time WebSocket communication, and low-latency request pipelines backed by PostgreSQL, MongoDB, and Redis *(e.g., PostgreSQL-backed session APIs in **ProdInsights** and low-latency FastAPI services in **ZeroToZen** and **Empathia**)*.
-- **Applied AI, RAG & Agentic Orchestration** — Engineering stateful multi-step LLM pipelines, ChromaDB-backed semantic retrieval, and context-aware NLP workflows *(e.g., LangGraph orchestration in **ProdInsights** and retrieval-augmented pipelines in **ZeroToZen** and **Empathia**)*.
-- **Deep Learning, Vision & NLP** — Building, training, and fine-tuning neural architectures from scratch and with modern frameworks across computer vision and sequence modeling *(e.g., Vision Transformers in **Brain Tumour Prediction**, sequence-to-sequence modeling in **English–Telugu Translator**, and custom tensor networks in **Neural Network from Scratch**)*.
-- **Full-Stack Delivery & Cloud Infrastructure** — Shipping React and Python web interfaces integrated with scalable backends, containerized with Docker, automated via CI/CD, and deployed on AWS, Microsoft Azure, and cloud platforms *(e.g., React + DRF architecture in **ProdInsights** and live model serving in **Brain Tumour Prediction**)*.
+- **Backend Systems & API Architecture** — Designing RESTful services, MCP tool servers (FastMCP), session-managed background workflows, real-time WebSocket communication, and low-latency request pipelines backed by PostgreSQL, MySQL, MongoDB, and Redis *(e.g., PostgreSQL-backed session APIs in **ProdInsights** and low-latency FastAPI services in **ZeroToZen** and **Empathia**)*.
+- **Applied AI, RAG & Agentic Orchestration** — Engineering stateful multi-step LLM pipelines, ChromaDB-backed semantic retrieval, Model Context Protocol integrations, and context-aware NLP workflows *(e.g., LangGraph orchestration in **ProdInsights** and retrieval-augmented pipelines in **ZeroToZen** and **Empathia**)*.
+- **Deep Learning, Data & NLP Modeling** — Building, training, and fine-tuning neural architectures alongside structured data pipelines with PyTorch, scikit-learn, NumPy, and Pandas across computer vision and sequence modeling *(e.g., Vision Transformers in **Brain Tumour Prediction**, sequence-to-sequence modeling in **English–Telugu Translator**, and custom tensor networks in **Neural Network from Scratch**)*.
+- **Full-Stack Delivery & Cloud Infrastructure** — Shipping React and Python web interfaces integrated with scalable backends, containerized with Docker across Linux, Ubuntu, and WSL environments, automated via CI/CD, and deployed on AWS, Microsoft Azure, and cloud platforms *(e.g., React + DRF architecture in **ProdInsights** and live model serving in **Brain Tumour Prediction**)*.
 - **Core CS & Problem Solving** — Applying Data Structures, Algorithms, Object-Oriented Programming, and System Design principles to write maintainable software, reinforced by **500+ algorithmic problems** solved across LeetCode, Codeforces, HackerRank, and GeeksforGeeks.
 
 ---
@@ -82,4 +90,3 @@ Computer Science undergraduate specializing in backend services, database-backed
 
 - **B.Tech in Computer Science & Engineering** — Institute of Aeronautical Engineering *(Expected 2028 · CGPA: 8.59)*
 - **Certifications:** Microsoft Certified: Azure AI Fundamentals (AI-901) · Harvard CS50x · AWS for Administrators · JPMorgan Chase Software Engineering Job Simulation
-
