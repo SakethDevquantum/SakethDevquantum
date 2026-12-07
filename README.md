@@ -1,1 +1,85 @@
+<div align="center">
+
+# Narayanagari Saketh Reddy
+
+**Software Engineer · Backend, Full-Stack & Applied AI**
+
+Computer Science undergraduate specializing in backend services, database-backed full-stack applications, and production-oriented AI workflows, grounded in Data Structures, Algorithms, OOP, and System Design.
+
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin-white&logoColor=white)](https://www.linkedin.com/in/saketh-reddy-narayanagari-519a37323/)
+[![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:narayanagarisakethreddy@gmail.com)
+
+</div>
+
+---
+
+## Technical Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=4B8BBE)
+![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![SQL](https://img.shields.io/badge/SQL-161B22?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMzOEJERjgiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48ZWxsaXBzZSBjeD0iMTIiIGN5PSI1IiByeD0iOSIgcnk9IjMiLz48cGF0aCBkPSJNMyA1VjE5QTkgMyAwIDAgMCAyMSAxOVY1Ii8%2BPHBhdGggZD0iTTMgMTJBOSAzIDAgMCAwIDIxIDEyIi8%2BPC9zdmc%2B)
+
+**Backend & APIs**
+
+![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-161B22?style=for-the-badge&logo=django&logoColor=44B78B)
+![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=for-the-badge&logo=fastapi&logoColor=009688)
+![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![Express.js](https://img.shields.io/badge/Express.js-161B22?style=for-the-badge&logo=express&logoColor=FFFFFF)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-161B22?style=for-the-badge&logo=socketdotio&logoColor=FFFFFF)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-161B22?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMzOEJERjgiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIxNiIgeT0iMTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHJ4PSIxIi8%2BPHJlY3QgeD0iMiIgeT0iMTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHJ4PSIxIi8%2BPHJlY3QgeD0iOSIgeT0iMiIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcng9IjEiLz48cGF0aCBkPSJNNSAxNnYtM2ExIDEgMCAwIDEgMS0xaDEyYTEgMSAwIDAgMSAxIDF2MyIvPjxwYXRoIGQ9Ik0xMiAxMlY4Ii8%2BPC9zdmc%2B)
+
+**Frontend & Interfaces**
+
+![React](https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css&logoColor=38BDF8)
+![Streamlit](https://img.shields.io/badge/Streamlit-161B22?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
+
+**Databases & Vector Stores**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=60A5FA)
+![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=47A248)
+![Redis](https://img.shields.io/badge/Redis-161B22?style=for-the-badge&logo=redis&logoColor=FF4438)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-161B22?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNGNTlFMEIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMi45NyAxMi45MkEyIDIgMCAwIDAgMiAxNC42M3YzLjI0YTIgMiAwIDAgMCAuOTcgMS43MWwzIDEuOGEyIDIgMCAwIDAgMi4wNiAwTDEyIDE5di01LjVsLTUtMy00LjAzIDIuNDJaIi8%2BPHBhdGggZD0ibTcgMTYuNS00Ljc0LTIuODUiLz48cGF0aCBkPSJtNyAxNi41IDUtMyIvPjxwYXRoIGQ9Ik03IDE2LjV2NS4xNyIvPjxwYXRoIGQ9Ik0xMiAxMy41VjE5bDMuOTcgMi4zOGEyIDIgMCAwIDAgMi4wNiAwbDMtMS44YTIgMiAwIDAgMCAuOTctMS43MXYtMy4yNGEyIDIgMCAwIDAtLjk3LTEuNzFMMTcgMTAuNWwtNSAzWiIvPjxwYXRoIGQ9Im0xNyAxNi41LTUtMyIvPjxwYXRoIGQ9Im0xNyAxNi41IDQuNzQtMi44NSIvPjxwYXRoIGQ9Ik0xNyAxNi41djUuMTciLz48cGF0aCBkPSJNNy45NyA0LjQyQTIgMiAwIDAgMCA3IDYuMTN2NC4zN2w1IDMgNS0zVjYuMTNhMiAyIDAgMCAwLS45Ny0xLjcxbC0zLTEuOGEyIDIgMCAwIDAtMi4wNiAwbC0zIDEuOFoiLz48cGF0aCBkPSJNMTIgOCA3LjI2IDUuMTUiLz48cGF0aCBkPSJtMTIgOCA0Ljc0LTIuODUiLz48cGF0aCBkPSJNMTIgMTMuNVY4Ii8%2BPC9zdmc%2B)
+
+**AI, Machine Learning & Data**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-161B22?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-161B22?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-161B22?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![Transformers](https://img.shields.io/badge/Transformers-161B22?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNBNzhCRkEiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIuODMgMi4xOGEyIDIgMCAwIDAtMS42NiAwTDIuNiA2LjA4YTEgMSAwIDAgMCAwIDEuODNsOC41OCAzLjkxYTIgMiAwIDAgMCAxLjY2IDBsOC41OC0zLjlhMSAxIDAgMCAwIDAtMS44M3oiLz48cGF0aCBkPSJNMiAxMmExIDEgMCAwIDAgLjU4LjkxbDguNiAzLjkxYTIgMiAwIDAgMCAxLjY1IDBsOC41OC0zLjlBMSAxIDAgMCAwIDIyIDEyIi8%2BPHBhdGggZD0iTTIgMTdhMSAxIDAgMCAwIC41OC45MWw4LjYgMy45MWEyIDIgMCAwIDAgMS42NSAwbDguNTgtMy45QTEgMSAwIDAgMCAyMiAxNyIvPjwvc3ZnPg%3D%3D)
+![LangChain](https://img.shields.io/badge/LangChain-161B22?style=for-the-badge&logo=langchain&logoColor=34D399)
+![LangGraph](https://img.shields.io/badge/LangGraph-161B22?style=for-the-badge&logo=langgraph&logoColor=38BDF8)
+![NumPy](https://img.shields.io/badge/NumPy-161B22?style=for-the-badge&logo=numpy&logoColor=4DABCF)
+![Jupyter](https://img.shields.io/badge/Jupyter-161B22?style=for-the-badge&logo=jupyter&logoColor=F37626)
+
+**Cloud, Containers & DevOps**
+
+![AWS](https://custom-icon-badges.demolab.com/badge/AWS-161B22?style=for-the-badge&logo=aws&logoColor=FF9900)
+![Microsoft Azure](https://custom-icon-badges.demolab.com/badge/Azure-161B22?style=for-the-badge&logo=msazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-161B22?style=for-the-badge&logo=githubactions&logoColor=2088FF)
+![Render](https://img.shields.io/badge/Render-161B22?style=for-the-badge&logo=render&logoColor=46E3B7)
+
+---
+
+## Capabilities
+
+- **Backend Systems & API Architecture** — Designing RESTful services, session-managed background workflows, real-time WebSocket communication, and low-latency request pipelines backed by PostgreSQL, MongoDB, and Redis *(e.g., PostgreSQL-backed session APIs in **ProdInsights** and low-latency FastAPI services in **ZeroToZen** and **Empathia**)*.
+- **Applied AI, RAG & Agentic Orchestration** — Engineering stateful multi-step LLM pipelines, ChromaDB-backed semantic retrieval, and context-aware NLP workflows *(e.g., LangGraph orchestration in **ProdInsights** and retrieval-augmented pipelines in **ZeroToZen** and **Empathia**)*.
+- **Deep Learning, Vision & NLP** — Building, training, and fine-tuning neural architectures from scratch and with modern frameworks across computer vision and sequence modeling *(e.g., Vision Transformers in **Brain Tumour Prediction**, sequence-to-sequence modeling in **English–Telugu Translator**, and custom tensor networks in **Neural Network from Scratch**)*.
+- **Full-Stack Delivery & Cloud Infrastructure** — Shipping React and Python web interfaces integrated with scalable backends, containerized with Docker, automated via CI/CD, and deployed on AWS, Microsoft Azure, and cloud platforms *(e.g., React + DRF architecture in **ProdInsights** and live model serving in **Brain Tumour Prediction**)*.
+- **Core CS & Problem Solving** — Applying Data Structures, Algorithms, Object-Oriented Programming, and System Design principles to write maintainable software, reinforced by **500+ algorithmic problems** solved across LeetCode, Codeforces, HackerRank, and GeeksforGeeks.
+
+---
+
+## Education & Credentials
+
+- **B.Tech in Computer Science & Engineering** — Institute of Aeronautical Engineering *(Expected 2028 · CGPA: 8.59)*
+- **Certifications:** Microsoft Certified: Azure AI Fundamentals (AI-901) · Harvard CS50x · AWS for Administrators · JPMorgan Chase Software Engineering Job Simulation
 
