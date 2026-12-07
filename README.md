@@ -2,7 +2,7 @@
 
 # Narayanagari Saketh Reddy
 
-**Software Engineer · Backend, Full-Stack & Applied AI**
+**Software Developer · Backend, Full-Stack & Applied AI**
 
 Computer Science undergraduate specializing in backend services, database-backed full-stack applications, and production-oriented AI workflows, grounded in Data Structures, Algorithms, OOP, and System Design.
 
